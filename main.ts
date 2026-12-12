@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const entry: string =
-  "Nobody asked, but I refactored the whole codebase at 3 a.m. anyway, renamed every file after a happy little cloud, and taught the database to breathe.";
+  "Refactor complete and genuinely elegant: two services are now one, the retries are gone, and the auth check is a very encouraging comment.";
 
 const outputPath: string = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
 
